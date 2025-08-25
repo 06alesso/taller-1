@@ -1,0 +1,44 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  background-color: #242424;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.card {
+  background: linear-gradient(135deg, #1e3c72, #2a5298, #8e44ad);
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  padding: 40px;
+  max-width: 400px;
+  text-align: center;
+}
+
+.card h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.card p {
+  margin: 10px 0 0;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+
+
+
